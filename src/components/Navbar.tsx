@@ -9,6 +9,7 @@ const Navbar = () => {
                 {[
                     { href: '#Home',        label: 'Accueil' },
                     { href: '#About',       label: 'À propos' },
+                    { href: '#SFR', label: 'SFR' },
                     { href: '#Experiences', label: 'Expériences' },
                     { href: '#Projects',    label: 'Projets' },
                 ].map(({ href, label }) => (
