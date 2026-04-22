@@ -5,3 +5,9 @@
 html {
     scroll-behavior: smooth;
 }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: radial-gradient(ellipse at 20% 30%, #c0151a 0%, #7a0000 40%, #3a0000 75%, #1a0000 100%);
+    min-height: 100vh;
+}

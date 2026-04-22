@@ -1,12 +1,16 @@
 interface TitleProps {
-    title : string
+    title: string
 }
-const Title = ({title} : TitleProps) => {
-  return (
-    <h1 className="uppercase font-bold mb-5 text-center text-3xl">
-      {title}
-    </h1>
-  )
+
+const Title = ({ title }: TitleProps) => {
+    return (
+        <div className="flex flex-col items-center mb-8">
+            <h1 className="uppercase font-extrabold text-3xl text-white tracking-wider text-center">
+                {title}
+            </h1>
+            <div className="mt-2 h-1 w-16 rounded-full bg-accent" />
+        </div>
+    )
 }
 
 export default Title
