@@ -1,6 +1,8 @@
 import About from "./components/About";
 import SFR from "./components/SFR";
-import Experiences from "./components/Experiences";
+import Missions from "./components/Missions";
+import Veille from "./components/Veille";
+import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Home from "./components/Home";
 import Navbar from "./components/Navbar";
@@ -16,10 +18,12 @@ export default function App() {
 
       <About />
       <SFR />
+      <Missions />
+      <Veille />
 
       <div className="p-5 md:px-[15%]">
-        <Experiences />
         <Projects />
+        <Contact />
       </div>
 
       <Footer />
