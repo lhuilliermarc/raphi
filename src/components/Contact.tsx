@@ -1,4 +1,5 @@
 import { useRef } from 'react'
+import { Phone, Mail, Linkedin } from 'lucide-react'
 import Title from './Title'
 
 const Contact = () => {
@@ -24,7 +25,9 @@ const Contact = () => {
                 <div className="flex flex-col gap-4 md:w-1/3">
                     <div className="p-5 rounded-xl border border-white/10" style={{background:'rgba(255,255,255,0.07)'}}>
                         <div className="flex items-start gap-4">
-                            <span className="text-2xl">📞</span>
+                            <div className="p-2 rounded-lg" style={{background:'rgba(204,26,26,0.2)'}}>
+                                <Phone className="w-5 h-5 text-accent" />
+                            </div>
                             <div>
                                 <p className="text-white/50 text-xs mb-1">Telephone</p>
                                 <a href="tel:0785655828" className="text-white font-semibold hover:text-accent transition-colors">07 85 65 58 28</a>
@@ -33,7 +36,9 @@ const Contact = () => {
                     </div>
                     <div className="p-5 rounded-xl border border-white/10" style={{background:'rgba(255,255,255,0.07)'}}>
                         <div className="flex items-start gap-4">
-                            <span className="text-2xl">📧</span>
+                            <div className="p-2 rounded-lg" style={{background:'rgba(204,26,26,0.2)'}}>
+                                <Mail className="w-5 h-5 text-accent" />
+                            </div>
                             <div>
                                 <p className="text-white/50 text-xs mb-1">Email</p>
                                 <a href="mailto:raphlevy55@gmail.com" className="text-white font-semibold hover:text-accent transition-colors text-sm">raphlevy55@gmail.com</a>
@@ -42,7 +47,9 @@ const Contact = () => {
                     </div>
                     <div className="p-5 rounded-xl border border-white/10" style={{background:'rgba(255,255,255,0.07)'}}>
                         <div className="flex items-start gap-4">
-                            <span className="text-2xl">💼</span>
+                            <div className="p-2 rounded-lg" style={{background:'rgba(204,26,26,0.2)'}}>
+                                <Linkedin className="w-5 h-5 text-accent" />
+                            </div>
                             <div>
                                 <p className="text-white/50 text-xs mb-1">LinkedIn</p>
                                 <a href="https://www.linkedin.com/in/raphael-levy-129b88367/" target="_blank" rel="noopener noreferrer" className="text-white font-semibold hover:text-accent transition-colors text-sm">Raphael Levy</a>
